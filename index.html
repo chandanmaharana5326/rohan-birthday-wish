@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f8e9ed">
+<title>For Chinmayi Ji ♡</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&family=Dancing+Script:wght@500;600;700&display=swap');
+:root{--ink:#573d49;--rose:#d98fa5;--blush:#f8e9ed;--cream:#fffaf5;--gold:#c79c69}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:'DM Sans',sans-serif;overflow-x:hidden}
+button{font:inherit}
+#musicBtn{position:fixed;right:17px;top:17px;z-index:20;border:1px solid #ffffffa8;background:#fffaf0dd;color:var(--ink);padding:11px 15px;border-radius:30px;box-shadow:0 5px 20px #74495b20;backdrop-filter:blur(10px);cursor:pointer}
+section{position:relative;min-height:100svh;padding:76px 20px;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.hero{background:radial-gradient(circle at 20% 20%,#fff 0 3%,transparent 25%),linear-gradient(145deg,#f9e9ed,#f4dce4 55%,#fff4e9);text-align:center}
+.hero:before,.hero:after{content:"";position:absolute;width:260px;height:260px;border:1px solid #fff9;border-radius:50%;pointer-events:none}
+.hero:before{left:-100px;top:-100px}.hero:after{right:-110px;bottom:-110px;width:340px;height:340px}
+.hero-inner{max-width:760px;position:relative;z-index:1}
+.eyebrow{letter-spacing:4px;text-transform:uppercase;font-size:11px;color:#a36d80}
+.hero h1{font:600 clamp(42px,8vw,82px)/1.08 'Playfair Display',serif;margin:20px 0;color:#684655}
+.hero h1 span{font-family:'Dancing Script',cursive;color:#c77791;font-weight:600}
+.hero p{font-size:clamp(15px,2.5vw,18px);line-height:1.8;max-width:540px;margin:18px auto 28px;color:#785d68}
+.heart{font-size:32px;animation:pulse 1.7s infinite}
+@keyframes pulse{50%{transform:scale(1.18)}}
+.primary{border:0;border-radius:40px;padding:14px 25px;background:#bd7890;color:white;box-shadow:0 8px 24px #bd789044;cursor:pointer;transition:.25s}
+.primary:hover{transform:translateY(-3px);box-shadow:0 12px 28px #bd789055}
+.scroll-note{margin-top:26px;font-size:12px;letter-spacing:2px;color:#a47c88}
+.floating{position:absolute;opacity:.65;animation:float 8s ease-in-out infinite;pointer-events:none}
+.f1{left:9%;top:20%;font-size:26px}.f2{right:12%;top:28%;font-size:22px;animation-delay:2s}.f3{left:17%;bottom:17%;font-size:20px;animation-delay:3s}.f4{right:17%;bottom:14%;font-size:28px;animation-delay:1s}
+@keyframes float{50%{transform:translateY(-22px) rotate(12deg)}}
+.letter-section{background:linear-gradient(180deg,#fffaf5,#fff4f3)}
+.letter-wrap{width:min(850px,100%);position:relative}
+.section-kicker{text-align:center;color:#b17a8b;text-transform:uppercase;letter-spacing:3px;font-size:11px}
+.section-title{text-align:center;font:500 clamp(32px,5vw,48px) 'Playfair Display',serif;margin:12px 0 28px}
+.letter{background:#fffdf9;border:1px solid #f0dce0;border-radius:22px;padding:clamp(22px,5vw,48px);box-shadow:0 18px 55px #79536312;max-height:72svh;overflow:auto;scrollbar-width:thin;scrollbar-color:#d9a8b6 #fff7f4}
+.letter p{font-size:15px;line-height:1.95;margin:0 0 20px;white-space:pre-line}
+.letter .salute{font:600 25px 'Dancing Script',cursive;color:#bd7890}
+.letter .poem{font:500 17px/2 'Playfair Display',serif;color:#956477;text-align:center;padding:12px 5px}
+.letter .ending{text-align:center;font:600 25px 'Dancing Script',cursive;color:#b96e88}
+.letter::-webkit-scrollbar{width:6px}.letter::-webkit-scrollbar-thumb{background:#dfb4c0;border-radius:10px}
+.gallery-section{display:block;background:linear-gradient(180deg,#f8e8ed,#fdf4ed);padding:82px 18px 100px}
+.gallery-heading{text-align:center;margin:0 auto 42px;position:relative;z-index:2}
+.gallery-heading h2{font:500 clamp(34px,6vw,54px) 'Playfair Display',serif;margin:10px 0;color:#694958}
+.gallery-heading p{color:#92717d;font-size:14px}
+.rope-stage{width:min(1100px,100%);height:calc(100svh - 210px);min-height:430px;margin:auto;position:relative;overflow:hidden;border-radius:25px;background:linear-gradient(180deg,#fff9f4a8,#f8e8ed70);border:1px solid #fff;isolation:isolate}
+.rope{position:absolute;left:-2%;right:-2%;top:68px;height:3px;background:repeating-linear-gradient(to right,#c9a17c 0 7px,#ead7c5 7px 12px);box-shadow:0 0 0 1px #fff8}
+.photo-track{position:absolute;left:0;top:0;display:flex;flex-direction:row;align-items:flex-start;gap:0;width:max-content;padding:100px 55px 35px;will-change:transform;transform:translate3d(0,0,0)}
+.photo-set{display:flex;flex-direction:row;align-items:flex-start;gap:58px;flex:none;padding-right:58px}
+.gallery-controls{display:flex;justify-content:center;align-items:center;gap:12px;margin:22px auto 0;flex-wrap:wrap}
+.gallery-controls button{border:1px solid #d9b8c0;background:#fffaf7;color:#795666;border-radius:28px;padding:11px 19px;min-width:105px;box-shadow:0 5px 15px #79536312;cursor:pointer;font-weight:600}
+.gallery-controls button:hover{background:#f7e4e9;transform:translateY(-1px)}
+.gallery-controls button:focus-visible{outline:3px solid #bd7890;outline-offset:3px}
+.photo-card{position:relative;width:230px;padding:12px 12px 28px;background:#fffdf9;box-shadow:0 12px 28px #69495826;transform:rotate(var(--tilt));flex:none}
+.photo-card.first-meet{background:linear-gradient(145deg,#fff9e9,#fffdf9 48%);outline:2px solid #d8ad75;outline-offset:4px;box-shadow:0 16px 38px #b78a4d42;transform:rotate(-1deg) scale(1.035);z-index:2}
+.photo-card.first-meet:after{content:'♡';color:#c28a42;text-shadow:0 0 12px #f4d99a}
+.photo-card.first-meet figcaption{color:#a87932;font-size:21px}
+.first-meet-tag{display:block;text-align:center;margin:0 0 8px;color:#a87932;font:600 10px/1.3 'DM Sans',sans-serif;letter-spacing:2px;text-transform:uppercase}
+.photo-card.first-meet img{border:1px solid #ead4a7}
+.photo-card:before{content:"";position:absolute;top:-34px;left:50%;width:2px;height:34px;background:#bd9b7b}
+.photo-card:after{content:"♡";position:absolute;top:-48px;left:calc(50% - 8px);font-size:17px;color:#c77f96}
+.photo-card img{display:block;width:100%;height:245px;object-fit:cover;background:#f3e5e5}
+.photo-card figcaption{text-align:center;font:500 19px 'Dancing Script',cursive;color:#936b79;padding-top:10px}
+.photo-card .missing{height:245px;display:grid;place-items:center;text-align:center;padding:15px;background:linear-gradient(135deg,#f5e3e8,#fff4e7);color:#9c7481;font-size:13px;line-height:1.7}
+.gallery-footer{text-align:center;margin:28px auto 0;color:#9a7883;font-size:13px}
+ .final-section{background:radial-gradient(circle at 50% 15%,#fff 0 2%,transparent 28%),linear-gradient(145deg,#f7e3e9,#fff5eb);text-align:center}
+.final-card{width:min(760px,100%);padding:clamp(28px,6vw,60px);background:#fffdf9e8;border:1px solid #f0dce0;border-radius:28px;box-shadow:0 20px 65px #79536318;position:relative}
+.final-card:before,.final-card:after{content:"✿";position:absolute;color:#d59aaa;font-size:30px;opacity:.7}
+.final-card:before{top:17px;left:22px}.final-card:after{bottom:17px;right:22px}
+.final-card h2{font:500 clamp(34px,6vw,54px) 'Playfair Display',serif;margin:12px 0 24px;color:#694958}
+.final-card .shayari{font:500 clamp(18px,3vw,23px)/2 'Playfair Display',serif;color:#946477;margin:24px 0}
+.final-card .last-line{font:600 clamp(24px,4vw,34px) 'Dancing Script',cursive;color:#bd7890;margin-top:30px}
+.final-card p{line-height:1.9;color:#806673}
+footer{text-align:center;padding:35px 15px 55px;background:#f8e8ed;color:#896875;font-size:13px}
+footer strong{font:600 25px 'Dancing Script',cursive;color:#b96e88}
+.confetti{position:fixed;top:-30px;z-index:5;pointer-events:none;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(500deg);opacity:0}}
+@media(max-width:600px){
+ section{padding:68px 17px}.letter{max-height:74svh;padding:22px 19px}.letter p{font-size:14px;line-height:1.85}
+ .rope-stage{height:calc(100svh - 205px);min-height:430px}
+ .rope{top:58px}
+ .photo-card{width:min(205px,62vw);padding:9px 9px 23px}
+ .photo-card img,.photo-card .missing{height:195px}
+ .photo-track{padding:88px 28px 30px}.photo-set{gap:35px;padding-right:35px}.gallery-controls button{min-width:92px;padding:10px 15px}
+}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}}
+/* The gallery movement is controlled by JavaScript so the manual controls always work. */
+</style>
+</head>
+<body>
+<button id="musicBtn" aria-label="Play background music">♫ Play music</button>
+<audio id="bgMusic" loop preload="none"><source src="song.mp3" type="audio/mpeg"></audio>
+
+<section class="hero" id="home">
+  <span class="floating f1">✿</span><span class="floating f2">♡</span><span class="floating f3">✧</span><span class="floating f4">🌷</span>
+  <div class="hero-inner">
+    <div class="eyebrow">A little celebration, made with love</div>
+    <div class="heart">💗</div>
+    <h1>Happy Birthday,<br><span>Chinmayi Ji</span></h1>
+    <p>(Bacha Ji)! ❤️🥹🫂🧿🙏🏻✨</p>
+    <p>Today deserves a little extra sparkle, a thousand smiles, and a page made just for you.</p>
+    <button class="primary" onclick="document.querySelector('#letterSection').scrollIntoView({behavior:'smooth'})">Open your little surprise ♡</button>
+    <div class="scroll-note">MADE WITH LOTS OF LOVE · SCROLL DOWN</div>
+  </div>
+</section>
+
+<section class="letter-section" id="letterSection">
+ <div class="letter-wrap">
+  <div class="section-kicker">A letter from my heart</div>
+  <h2 class="section-title">For my Bacha Ji ♡</h2>
+  <article class="letter" id="letter">
+   <p class="salute">Happy Birthday, Chinmayi Ji (Bacha Ji)! ❤️🥹🫂🧿🙏🏻✨</p>
+   <p>I don't even know where to begin, because no words will ever be enough to explain how much you mean to me. But today, I want to make an effort to tell you everything that sometimes I fail to express.</p>
+   <p>Chinmayi Ji, you know what? Your birthday is special to me too, because it's the day someone so precious came into this world. Someone who unknowingly became such an important part of my life. I'm genuinely grateful that life brought you into my world. ❤️😭🤌🏻💗</p>
+   <p>I wish you could see yourself through my eyes just once. Maybe then you'd understand how special you are to me and how much happiness your little presence brings into my life. Your smile, your voice, your silly talks, your little complaints, your moods and even the smallest things about you have a special place in my heart.🫂🙏🏻🤌🏻💗🥹</p>
+   <p class="poem">Aur Bacha Ji, aapki khoobsurati ki tareef mein kya hi likhun,<br>Aapko dekhu toh alfaaz kam pad jaate hain,<br>Chaand ko dekha hai maine raaton mein kai baar,<br>Magar aapke chehre ke saamne woh bhi feeka nazar aata hai. 🌙❤️</p>
+   <p class="poem">Aapki muskurahat mein ek alag sa sukoon hai,<br>Aapki aankhon mein jaise koi khoobsurat junoon hai,<br>Na jaane kya baat hai aapke is masoom se chehre mein,<br>Jitni baar dekhu, utni baar dil ko aapse mohabbat hoti hai. 🥹💗</p>
+   <p>Bacha Ji, I may not be the perfect person, and I know there will be times when I make mistakes or fail to understand you. But please never question how much you matter to me. I don't want to be someone who is there only during your happy moments. I want to be someone you can count on during your difficult days too. Someone who listens to you without judging, understands your silence and reminds you that you don't have to face everything alone.🥰🤗✨♥️</p>
+   <p class="poem">Na chaand ki khwahish hai, na sitaaron ki farmaish hai,<br>Meri har chhoti si dua mein bas aapki khairiyat ki guzarish hai,<br>Aap hamesha yunhi hansti rahein,<br>Mere liye toh aapki muskurahat hi duniya ki sabse khoobsurat numaish hai. 🧿❤️</p>
+   <p>I wish I could give you a lifetime full of happiness. I wish every difficult day could lead to something beautiful, and every dream you've ever had could become reality. You deserve the softest kind of love, endless respect, genuine happiness and all the beautiful things this world has to offer.😺🧿✨🫶🏻💗</p>
+   <p>And Chinmayi Ji, never change yourself just to make the world happy. Never underestimate your worth. Never stop chasing your dreams. I want to see you grow, achieve everything you desire and become the person you've always dreamed of being. I'll always be proud of your little achievements as much as your biggest victories.😚💗🤌🏻🧿🤗</p>
+   <p class="poem">Aapki zulfon ki chhaon ho ya chehre ka noor,<br>Har andaaz mein lagti hain aap mujhe mashhoor,<br>Kaise bayaan karun aapki khoobsurati ka asar,<br>Aap saamne hoti hain toh kho jaata hai mera guroor. 🥹🌹</p>
+   <p>Sometimes I think about how a person can become so important without even realizing it. And then I think about you, Bacha Ji. You've become a beautiful part of my thoughts, my everyday happiness and my favourite memories. Even the simplest moments become special when they involve you.😇🫂💌🌟✨</p>
+   <p class="poem">Ek nazm likhun toh har lafz mein aapka naam aaye,<br>Koi ghazal likhun toh har sher mein aapka zikr aaye,<br>Kya khoob likha hai khuda ne aapko fursat se,<br>Jitni tareef karun, har baar kuch na kuch reh jaaye. ❤️🥀</p>
+   <p>I don't know what the future has written for us, but I genuinely wish for many more birthdays together, countless memories, endless conversations, silly fights followed by beautiful apologies and a thousand reasons to smile together.🫂💌🫶🏻♾️🧿✨</p>
+   <p>Chinmayi Ji, if there's one thing I want you to remember today, it's this: you are special, you are precious, and you deserve to be loved in a way that never makes you question your worth. ❤️🥹🤌🏻💗🧿🫂</p>
+   <p>Thank you for being in my life, Bacha Ji. Thank you for being the person you are. And thank you for giving me so many reasons to smile.🫠💗🫂✨</p>
+   <p>May this new chapter of your life bring you everything your heart has been silently wishing for.🧿🤌🏻💗🫂</p>
+   <p>Aur aakhir mein, bas itna kehna chahta hoon:</p>
+   <p class="poem">"Hazaaron chehre dekhe honge is duniya ke bazaar mein,<br>Magar jo sukoon aapko dekhkar milta hai, woh kahaan kisi aur mein,<br>Aap sirf khoobsurat nahi, meri duaon ka sabse haseen hissa hain,<br>Aur Bacha Ji, aapka muskurana hi meri pasandida tasveer hai." ❤️🥹🧿</p>
+   <p>Happy Birthday once again, my Chinmayi Ji, my Bacha Ji, my favourite person, my happiness and someone I'll always wish the very best for. ❤️🫂🫂🫶🏻♾️🤌🏻🧿💗</p>
+   <p class="poem">"Bacha Ji, agar mujhe dobara zindagi jeene ka mauka mile, toh main phir se wahi dua maangunga ki meri kahaani mein aapka naam zaroor likha ho woh bhi mere sath." ❤️🥹🫂🫶🏻💗🧿</p>
+   <p class="ending">I LOVE YOU SO MUCH,<br>CHINMAYI JI (BACHA JI). ❤️♾️✨🥰🫂</p>
+  </article>
+  <p style="text-align:center;color:#a17b87;font-size:12px;margin-top:17px">Take your time, Bacha Ji. This little letter is yours. ♡</p>
+ </div>
+</section>
+
+<section class="gallery-section" id="memories">
+ <div class="gallery-heading">
+  <div class="section-kicker">Little moments, forever memories</div>
+  <h2>A gallery of you ♡</h2>
+  <p>Like memories hanging softly in time…</p>
+ </div>
+ <div class="rope-stage">
+  <div class="rope"></div>
+  <div class="photo-track" id="photoTrack"></div>
+ </div>
+ <div class="gallery-controls" aria-label="Photo gallery controls">
+  <button type="button" id="galleryPrev" aria-label="Previous photos">← Previous</button>
+  <button type="button" id="galleryPlay" aria-label="Pause photo movement">Ⅱ Pause</button>
+  <button type="button" id="galleryNext" aria-label="Next photos">Next →</button>
+ </div>
+ <p class="gallery-footer">Nine little memories, moving gently along the same string. Use the buttons to move through them yourself, too. The first one is where it all began. ♡</p>
+</section>
+
+<section class="final-section" id="lastPage">
+ <div class="final-card">
+  <div class="section-kicker">One last little thing, Bacha Ji</div>
+  <div class="heart">💗</div>
+  <h2>A wish, just for you…</h2>
+  <p>Before this little surprise ends, I want to leave one thought with you. May you always find reasons to smile, courage when days feel heavy, and people who cherish the beautiful heart you have.</p>
+  <div class="shayari">
+   Aapki hansi se roshan meri har shaam rahe,<br>
+   Aapke chehre pe hamesha khushiyon ka naam rahe,<br>
+   Zindagi chahe jitne bhi mod lekar aaye,<br>
+   Aapki har dua ke hisse mein sirf sukoon aur inaam rahe. 🌙❤️
+  </div>
+  <p>And if life ever gets a little difficult, I hope you remember how loved, valued and precious you are.</p>
+  <div class="last-line">Keep smiling, my favourite person. ♡</div>
+  <p style="margin-top:24px">Happy Birthday once again, Chinmayi Ji (Bacha Ji)! 🧿🫂♾️</p>
+ </div>
+</section>
+
+<footer>
+ <div>One more time, with all my heart…</div>
+ <strong>Happy Birthday, Bacha Ji! ♡</strong>
+ <div style="margin-top:8px">May life always be gentle and beautiful with you. 🧿</div>
+</footer>
+<script>
+const music=document.getElementById('bgMusic'), musicBtn=document.getElementById('musicBtn');
+musicBtn.addEventListener('click',async()=>{
+ try{
+  if(music.paused){await music.play();musicBtn.textContent='♫ Pause music';}
+  else{music.pause();musicBtn.textContent='♫ Play music';}
+ }catch(e){musicBtn.textContent='Add song.mp3 to play ♫';}
+});
+const track=document.getElementById('photoTrack');
+const galleryPrev=document.getElementById('galleryPrev');
+const galleryNext=document.getElementById('galleryNext');
+const galleryPlay=document.getElementById('galleryPlay');
+// Keep exactly nine photos in this folder: photo1.jpeg through photo9.jpeg.
+// photo1.jpeg is the first-meet photograph and receives its own golden frame.
+const photos=Array.from({length:9},(_,i)=>`photo${i+1}.jpeg`);
+function makeFrame(src,i){
+ const photoNumber=(i%photos.length)+1;
+ const fig=document.createElement('figure');
+ fig.className='photo-card'+(photoNumber===1?' first-meet':'');
+ fig.style.setProperty('--tilt',photoNumber===1?'-1deg':(photoNumber%2===0?'-2deg':'2deg'));
+ if(photoNumber===1){const tag=document.createElement('span');tag.className='first-meet-tag';tag.textContent='Our very first meet ✨';fig.appendChild(tag);}
+ const img=document.createElement('img');img.src=src;img.alt=photoNumber===1?'Our first meet together':'Chinmayi memory '+photoNumber;img.loading='eager';
+ const placeholder=document.createElement('div');placeholder.className='missing';
+ placeholder.innerHTML=photoNumber===1?'♡<br>Our first-meet photo<br><small>photo1.jpeg</small>':'♡<br>Photo not found<br><small>'+src+'</small>';
+ img.onerror=()=>{if(img.parentNode)img.replaceWith(placeholder)};
+ const cap=document.createElement('figcaption');
+ cap.textContent=photoNumber===1?'The day our story began ♡':['A little piece of happiness ♡','A memory to keep close ✨','My favourite kind of sunshine 🌷','Always worth a smile 💗'][((photoNumber-2)%4+4)%4];
+ fig.append(img,cap);return fig;
+}
+// Two identical sets allow a seamless loop. Each set has a measured pixel width.
+const firstSet=document.createElement('div');firstSet.className='photo-set';
+const secondSet=document.createElement('div');secondSet.className='photo-set';
+photos.forEach((src,i)=>firstSet.appendChild(makeFrame(src,i)));
+photos.forEach((src,i)=>secondSet.appendChild(makeFrame(src,i)));
+track.append(firstSet,secondSet);
+let galleryAnimation=null;
+let setWidth=0;
+function setupGalleryMotion(){
+ if(galleryAnimation)galleryAnimation.cancel();
+ setWidth=firstSet.getBoundingClientRect().width;
+ if(!setWidth)return;
+ galleryAnimation=track.animate(
+  [{transform:'translateX(0px)'},{transform:`translateX(-${setWidth}px)`}],
+  {duration:52000,iterations:Infinity,easing:'linear'}
+ );
+ galleryAnimation.play();galleryPlay.textContent='Ⅱ Pause';galleryPlay.setAttribute('aria-label','Pause photo movement');
+}
+function moveGallery(direction){
+ if(!galleryAnimation||!setWidth)return;
+ const oneCard=firstSet.querySelector('.photo-card');
+ const gap=parseFloat(getComputedStyle(firstSet).gap)||0;
+ const step=(oneCard?oneCard.getBoundingClientRect().width:230)+gap;
+ const duration=Number(galleryAnimation.effect.getTiming().duration)||52000;
+ const current=Number(galleryAnimation.currentTime)||0;
+ galleryAnimation.currentTime=(current+direction*(step/setWidth)*duration+duration)%duration;
+}
+galleryPrev.addEventListener('click',()=>moveGallery(-1));
+galleryNext.addEventListener('click',()=>moveGallery(1));
+galleryPlay.addEventListener('click',()=>{
+ if(!galleryAnimation)return;
+ if(galleryAnimation.playState==='running'){
+  galleryAnimation.pause();galleryPlay.textContent='▶ Play';galleryPlay.setAttribute('aria-label','Play photo movement');
+ }else{
+  galleryAnimation.play();galleryPlay.textContent='Ⅱ Pause';galleryPlay.setAttribute('aria-label','Pause photo movement');
+ }
+});
+window.addEventListener('load',setupGalleryMotion);
+window.addEventListener('resize',()=>{if(galleryAnimation)setupGalleryMotion()});
+if(document.readyState==='complete')setupGalleryMotion();
+let confettiTimer;
+function sprinkle(){
+ const symbols=['♡','✿','✨','🌸'];
+ for(let i=0;i<24;i++){
+  const el=document.createElement('span');el.className='confetti';el.textContent=symbols[Math.floor(Math.random()*symbols.length)];
+  el.style.left=Math.random()*100+'vw';el.style.animationDuration=(5+Math.random()*5)+'s';el.style.fontSize=(12+Math.random()*15)+'px';
+  document.body.appendChild(el);setTimeout(()=>el.remove(),10500);
+ }
+}
+sprinkle();setInterval(sprinkle,9000);
+</script>
+</body>
+</html>
